@@ -976,6 +976,14 @@ const LIVE_SERVERS = [
 ];
 const _CAUSAL = {
   "RO:0002629": ["directly positively regulates","pos"],
+  "RO:0002407": ["indirectly positively regulates","pos"],
+  "RO:0002409": ["indirectly negatively regulates","neg"],
+  "RO:0002213": ["positively regulates","pos"],
+  "RO:0002212": ["negatively regulates","neg"],
+  "RO:0002211": ["regulates","input"],
+  "RO:0002578": ["directly regulates","input"],
+  "RO:0012009": ["constitutively upstream of","input"],
+  "RO:0002418": ["causally upstream of or within","input"],
   "RO:0002630": ["directly negatively regulates","neg"],
   "RO:0002304": ["causally upstream of, positive effect","pos"],
   "RO:0002305": ["causally upstream of, negative effect","neg"],

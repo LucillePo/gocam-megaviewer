@@ -1,6 +1,5 @@
 # GO-CAM models to include in the viewer -- one ID per line.
-# Edit this list (add/remove IDs). Refreshed from live Noctua every day by .github/workflows/refresh-viewer2.yml
-# (on the hub: ~/GO-CAM-Viewer2/my-models.txt + refresh.sh; keep both lists the same).
+# Edit this list (add/remove IDs), then run:  ./refresh.sh
 # Read from Noctua LIVE (anonymous barista read, no token), falling back to dev if not on live.
 # Lines starting with # and blank lines are ignored.
 
@@ -53,3 +52,7 @@ gomodel:6b01078700000087
 gomodel:6aff774700001973
 gomodel:6aff774700002358
 gomodel:6aff774700002117
+
+# sixth set: added 2026-12-02
+gomodel:6b01078700000158
+gomodel:6ac817cf00002250
