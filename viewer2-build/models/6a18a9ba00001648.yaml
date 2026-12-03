@@ -659,8 +659,8 @@ activities:
     predicate: RO:0002234
     molecule: gomodel:6a18a9ba00001648/6a18a9ba00001662
 molecules:
-- id: gomodel:6a18a9ba00001648/6a18a9ba00001720
-  term: CHEBI:57746
+- id: gomodel:6a18a9ba00001648/6a18a9ba00001664
+  term: CHEBI:29108
   located_in:
     type: CellularAnatomicalEntityAssociation
     evidence: []
@@ -671,8 +671,8 @@ molecules:
       provided_by:
       - https://www.uniprot.org
     term: GO:0005829
-- id: gomodel:6a18a9ba00001648/6a18a9ba00001664
-  term: CHEBI:29108
+- id: gomodel:6a18a9ba00001648/6a18a9ba00001720
+  term: CHEBI:57746
   located_in:
     type: CellularAnatomicalEntityAssociation
     evidence: []

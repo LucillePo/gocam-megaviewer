@@ -581,18 +581,6 @@ molecules:
     term: GO:0005829
 - id: gomodel:6a0784b700005841/6a0784b700005911
   term: UniProtKB:Q02846
-- id: gomodel:6a0784b700005841/6a0784b700005894
-  term: CHEBI:29101
-  located_in:
-    type: CellularAnatomicalEntityAssociation
-    evidence: []
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-1522-9900
-      date: '2026-05-28'
-      provided_by:
-      - https://www.uniprot.org
-    term: GO:0005576
 - id: gomodel:6a0784b700005841/6a0784b700005870
   term: CHEBI:37565
   located_in:
@@ -605,6 +593,18 @@ molecules:
       provided_by:
       - https://www.uniprot.org
     term: GO:0005829
+- id: gomodel:6a0784b700005841/6a0784b700005894
+  term: CHEBI:29101
+  located_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence: []
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-05-28'
+      provided_by:
+      - https://www.uniprot.org
+    term: GO:0005576
 - id: gomodel:6a0784b700005841/6a0784b700005900
   term: CHEBI:29101
   located_in:
