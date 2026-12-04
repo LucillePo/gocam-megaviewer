@@ -407,7 +407,7 @@ activities:
       date: '2026-10-05'
       provided_by:
       - http://geneontology.org
-    predicate: RO:0012009
+    predicate: RO:0019004
     downstream_activity: gomodel:6ab067da00002482/6ab067da00002494
 - id: gomodel:6ab067da00002482/6ab067da00002494
   enabled_by:

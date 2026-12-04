@@ -200,57 +200,6 @@ activities:
       provided_by:
       - http://geneontology.org
     term: GO:0032983
-    has_part:
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:32999066
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-02'
-          provided_by:
-          - http://geneontology.org
-      - term: ECO:0000314
-        reference: PMID:8589992
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-02'
-          provided_by:
-          - http://geneontology.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-11-02'
-        provided_by:
-        - http://geneontology.org
-      term: UniProtKB:P39086
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:7536611
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-02'
-          provided_by:
-          - http://geneontology.org
-      - term: ECO:0000314
-        reference: PMID:32999066
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-02'
-          provided_by:
-          - http://geneontology.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-11-02'
-        provided_by:
-        - http://geneontology.org
-      term: UniProtKB:Q13002
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0015277
@@ -412,64 +361,6 @@ activities:
       provided_by:
       - http://geneontology.org
     term: GO:0031201
-    has_part:
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:1313277
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-19'
-          provided_by:
-          - http://geneontology.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-11-19'
-        provided_by:
-        - http://geneontology.org
-      term: UniProtKB:P63027
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:98331
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-19'
-          provided_by:
-          - http://geneontology.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-11-19'
-        provided_by:
-        - http://geneontology.org
-      term: UniProtKB:P60880
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:103077
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-19'
-          provided_by:
-          - http://geneontology.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-11-19'
-        provided_by:
-        - http://geneontology.org
-      term: UniProtKB:Q13277-4
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0005484
@@ -1060,7 +951,7 @@ objects:
   label: cytosol
   type: gocam:Object
 - id: GO:0005484
-  label: SNAP receptor activity
+  label: helical-bundle zippering fusogenic activity
   type: gocam:Object
 - id: GO:0031201
   label: SNARE complex

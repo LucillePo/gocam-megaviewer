@@ -639,41 +639,6 @@ activities:
       provided_by:
       - https://www.uniprot.org
     term: GO:7770030
-    has_part:
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:20940301
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2025-11-25'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2025-11-25'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:P35913
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:20940301
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2025-11-25'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2025-11-25'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:P16499
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0047555
@@ -837,45 +802,6 @@ activities:
       provided_by:
       - https://www.uniprot.org
     term: GO:0017071
-    has_part:
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - UniProtKB:Q28181
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-05-21'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-05-11'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:Q14028
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - UniProtKB:Q00194
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-05-11'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-05-11'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:P29973
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0005223

@@ -118,6 +118,149 @@ activities:
       - https://www.uniprot.org
     predicate: RO:0002630
     downstream_activity: gomodel:68fac5ed00003872/69ea894900000222
+- id: gomodel:68fac5ed00003872/69ea894900000234
+  enabled_by:
+    type: EnabledByGeneProductAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:21127010
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-05-06'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-05-06'
+      provided_by:
+      - https://www.uniprot.org
+    term: UniProtKB:P51160
+  molecular_function:
+    type: MolecularFunctionAssociation
+    term: GO:0047555
+  occurs_in:
+    type: CellularAnatomicalEntityAssociation
+    evidence:
+    - term: ECO:0000250
+      reference: GO_REF:0000024
+      with_objects:
+      - MGI:105956
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-05-08'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-05-06'
+      provided_by:
+      - https://www.uniprot.org
+    term: GO:0120201
+    part_of:
+      type: CellTypeAssociation
+      evidence:
+      - term: ECO:0000250
+        reference: GO_REF:0000024
+        with_objects:
+        - MGI:105956
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-05-21'
+          provided_by:
+          - https://www.uniprot.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-05-21'
+        provided_by:
+        - https://www.uniprot.org
+      term: CL:0000573
+  part_of:
+    type: BiologicalProcessAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:21127010
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-05-06'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-05-06'
+      provided_by:
+      - https://www.uniprot.org
+    term: GO:0141190
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000315
+        reference: PMID:19615668
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-05-06'
+          provided_by:
+          - https://www.uniprot.org
+      - term: ECO:0000315
+        reference: PMID:21127010
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0003-1522-9900
+          date: '2026-05-06'
+          provided_by:
+          - https://www.uniprot.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-05-06'
+        provided_by:
+        - https://www.uniprot.org
+      term: GO:0007601
+  molecular_associations:
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:21127010
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-10-01'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-10-01'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002233
+    molecule: gomodel:68fac5ed00003872/6ab5999400001448
+  - type: MoleculeAssociation
+    evidence:
+    - term: ECO:0000314
+      reference: PMID:21127010
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0003-1522-9900
+        date: '2026-10-01'
+        provided_by:
+        - https://www.uniprot.org
+    provenances:
+    - contributor:
+      - https://orcid.org/0000-0003-1522-9900
+      date: '2026-10-01'
+      provided_by:
+      - https://www.uniprot.org
+    predicate: RO:0002234
+    molecule: gomodel:68fac5ed00003872/6ab5999400001456
 - id: gomodel:68fac5ed00003872/69ea894900003340
   enabled_by:
     type: EnabledByProteinComplexAssociation
@@ -137,41 +280,6 @@ activities:
       provided_by:
       - https://www.uniprot.org
     term: GO:0017071
-    has_part:
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000315
-        reference: PMID:12815043
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-05-07'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-05-07'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:Q9NQW8
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:12815043
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-05-07'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-05-07'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:Q16281
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0005223
@@ -327,149 +435,6 @@ activities:
       - https://www.uniprot.org
     predicate: RO:0002407
     downstream_activity: gomodel:68fac5ed00003872/6aff774700002536
-- id: gomodel:68fac5ed00003872/69ea894900000234
-  enabled_by:
-    type: EnabledByGeneProductAssociation
-    evidence:
-    - term: ECO:0000314
-      reference: PMID:21127010
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-05-06'
-        provided_by:
-        - https://www.uniprot.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-1522-9900
-      date: '2026-05-06'
-      provided_by:
-      - https://www.uniprot.org
-    term: UniProtKB:P51160
-  molecular_function:
-    type: MolecularFunctionAssociation
-    term: GO:0047555
-  occurs_in:
-    type: CellularAnatomicalEntityAssociation
-    evidence:
-    - term: ECO:0000250
-      reference: GO_REF:0000024
-      with_objects:
-      - MGI:105956
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-05-08'
-        provided_by:
-        - https://www.uniprot.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-1522-9900
-      date: '2026-05-06'
-      provided_by:
-      - https://www.uniprot.org
-    term: GO:0120201
-    part_of:
-      type: CellTypeAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:105956
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-05-21'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-05-21'
-        provided_by:
-        - https://www.uniprot.org
-      term: CL:0000573
-  part_of:
-    type: BiologicalProcessAssociation
-    evidence:
-    - term: ECO:0000314
-      reference: PMID:21127010
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-05-06'
-        provided_by:
-        - https://www.uniprot.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-1522-9900
-      date: '2026-05-06'
-      provided_by:
-      - https://www.uniprot.org
-    term: GO:0141190
-    part_of:
-      type: BiologicalProcessAssociation
-      evidence:
-      - term: ECO:0000315
-        reference: PMID:19615668
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-05-06'
-          provided_by:
-          - https://www.uniprot.org
-      - term: ECO:0000315
-        reference: PMID:21127010
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-05-06'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-05-06'
-        provided_by:
-        - https://www.uniprot.org
-      term: GO:0007601
-  molecular_associations:
-  - type: MoleculeAssociation
-    evidence:
-    - term: ECO:0000314
-      reference: PMID:21127010
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-10-01'
-        provided_by:
-        - https://www.uniprot.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-1522-9900
-      date: '2026-10-01'
-      provided_by:
-      - https://www.uniprot.org
-    predicate: RO:0002233
-    molecule: gomodel:68fac5ed00003872/6ab5999400001448
-  - type: MoleculeAssociation
-    evidence:
-    - term: ECO:0000314
-      reference: PMID:21127010
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-10-01'
-        provided_by:
-        - https://www.uniprot.org
-    provenances:
-    - contributor:
-      - https://orcid.org/0000-0003-1522-9900
-      date: '2026-10-01'
-      provided_by:
-      - https://www.uniprot.org
-    predicate: RO:0002234
-    molecule: gomodel:68fac5ed00003872/6ab5999400001456
 - id: gomodel:68fac5ed00003872/68fac5ed00003882
   enabled_by:
     type: EnabledByGeneProductAssociation

@@ -20,10 +20,7 @@ comments:
 
   Not modelled: voltage-gated Na+ channels (NaV1.6/1.7), which contribute to the action
   potential upstroke; GIP and glucagon receptor input. Downstream steps were not tested
-  with GLP-1 itself, and several edges are ISS from rodent orthologues.
-
-
-  '
+  with GLP-1 itself, and several edges are ISS from rodent orthologues.'
 activities:
 - id: gomodel:6ac817cf00002250/6ac817cf00003226
   enabled_by:
@@ -1010,41 +1007,6 @@ activities:
       provided_by:
       - https://www.uniprot.org
     term: GO:1902937
-    has_part:
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:29286281
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0002-5283-6593
-          date: '2026-10-20'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0002-5283-6593
-        date: '2026-10-20'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:Q14654
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:29286281
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0002-5283-6593
-          date: '2026-10-20'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0002-5283-6593
-        date: '2026-10-20'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:Q09428
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0005242

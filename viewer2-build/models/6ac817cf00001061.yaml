@@ -53,57 +53,6 @@ activities:
       provided_by:
       - https://www.uniprot.org
     term: GO:0032983
-    has_part:
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:8589992
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0002-5283-6593
-          date: '2026-10-14'
-          provided_by:
-          - https://www.uniprot.org
-      - term: ECO:0000314
-        reference: PMID:32999066
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0002-5283-6593
-          date: '2026-10-15'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0002-5283-6593
-        date: '2026-10-15'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:P39086
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000314
-        reference: PMID:32999066
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0002-5283-6593
-          date: '2026-10-15'
-          provided_by:
-          - https://www.uniprot.org
-      - term: ECO:0000314
-        reference: PMID:7536611
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0002-5283-6593
-          date: '2026-10-15'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0002-5283-6593
-        date: '2026-10-15'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:Q13002
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0015277

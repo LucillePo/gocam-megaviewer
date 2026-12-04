@@ -1,6 +1,6 @@
 id: gomodel:6aff774700001973
-title: ' mGluR6-G(o)(GNAO1/GNB3/GNG13)-TRPM1 Cone ON-bipolar cascade_Visual Perception
-  (Human)'
+title: mGluR6-G(o)(GNAO1/GNB3/GNG13)-TRPM1 Cone ON-bipolar cascade_Visual Perception
+  (Human)
 taxon: NCBITaxon:9606
 status: production
 date_modified: '2026-11-26'
@@ -26,45 +26,6 @@ activities:
       provided_by:
       - https://www.uniprot.org
     term: GO:0031680
-    has_part:
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:95785
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-26'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-11-26'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:P16520
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:1925616
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-26'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-11-26'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:Q9P2W3
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0030159
@@ -309,45 +270,6 @@ activities:
       provided_by:
       - https://www.uniprot.org
     term: GO:0031680
-    has_part:
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:1925616
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-26'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-11-26'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:Q9P2W3
-    - type: ProteinComplexHasPartAssociation
-      evidence:
-      - term: ECO:0000250
-        reference: GO_REF:0000024
-        with_objects:
-        - MGI:95785
-        provenances:
-        - contributor:
-          - https://orcid.org/0000-0003-1522-9900
-          date: '2026-11-26'
-          provided_by:
-          - https://www.uniprot.org
-      provenances:
-      - contributor:
-        - https://orcid.org/0000-0003-1522-9900
-        date: '2026-11-26'
-        provided_by:
-        - https://www.uniprot.org
-      term: UniProtKB:P16520
   molecular_function:
     type: MolecularFunctionAssociation
     term: GO:0099106
