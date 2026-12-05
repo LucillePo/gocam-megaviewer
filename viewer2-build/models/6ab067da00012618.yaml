@@ -2,8 +2,8 @@ id: gomodel:6ab067da00012618
 title: Cav1.4-dependent glutamate release at the cone photoreceptor ribbon synapse_Visual
   Perception (Human)
 taxon: NCBITaxon:9606
-status: development
-date_modified: '2026-11-26'
+status: production
+date_modified: '2026-12-04'
 comments:
 - Curated with GO AI HUB. Cav1.4-dependent glutamate release at the cone photoreceptor
   ribbon synapse, to ON- and OFF-bipolar cells.
@@ -1039,7 +1039,7 @@ objects:
 provenances:
 - contributor:
   - https://orcid.org/0000-0003-1522-9900
-  date: '2026-11-26'
+  date: '2026-12-04'
   provided_by:
   - http://geneontology.org
   - https://www.uniprot.org

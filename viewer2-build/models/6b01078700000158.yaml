@@ -2,7 +2,7 @@ id: gomodel:6b01078700000158
 title: Dense core granule exocytosis for insulin secretion (Human)
 taxon: NCBITaxon:9606
 status: production
-date_modified: '2026-11-30'
+date_modified: '2026-12-04'
 activities:
 - id: gomodel:6b01078700000158/6b01078700000817
   enabled_by:
@@ -155,7 +155,25 @@ activities:
       date: '2026-11-24'
       provided_by:
       - http://geneontology.org
-    term: GO:0035774
+    term: GO:0045956
+    part_of:
+      type: BiologicalProcessAssociation
+      evidence:
+      - term: ECO:0000315
+        reference: PMID:18390794
+        provenances:
+        - contributor:
+          - https://orcid.org/0000-0002-8075-8625
+          date: '2026-12-04'
+          provided_by:
+          - https://www.uniprot.org
+      provenances:
+      - contributor:
+        - https://orcid.org/0000-0002-8075-8625
+        date: '2026-12-04'
+        provided_by:
+        - https://www.uniprot.org
+      term: GO:0035774
   molecular_associations:
   - type: MoleculeAssociation
     evidence:
@@ -508,9 +526,8 @@ objects:
 - id: CL:0000169
   label: type B pancreatic cell
   type: gocam:Object
-- id: GO:0035774
-  label: positive regulation of insulin secretion involved in cellular response to
-    glucose stimulus
+- id: GO:0045956
+  label: positive regulation of calcium ion-dependent exocytosis
   type: gocam:Object
 - id: CHEBI:29108
   label: calcium(2+)
@@ -563,6 +580,10 @@ objects:
 - id: GO:0005576
   label: extracellular region
   type: gocam:Object
+- id: GO:0035774
+  label: positive regulation of insulin secretion involved in cellular response to
+    glucose stimulus
+  type: gocam:Object
 - id: GO:0005179
   label: hormone activity
   type: gocam:Object
@@ -578,7 +599,7 @@ objects:
 provenances:
 - contributor:
   - https://orcid.org/0000-0002-8075-8625
-  date: '2026-11-30'
+  date: '2026-12-04'
   provided_by:
   - http://geneontology.org
   - https://www.uniprot.org
